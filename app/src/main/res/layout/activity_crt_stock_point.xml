@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center_vertical"
+        android:layout_marginTop="140dp"
+        android:background="@android:color/background_light"
+        android:orientation="vertical">
+        >
+
+        <LinearLayout
+            android:layout_width="1000dp"
+            android:layout_height="280dp"
+            android:layout_margin="2dp"
+            android:background="@color/colorPrimary"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="Point de Stock"
+                android:textColor="@color/colorAccent"
+                android:textSize="24sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/colorAccent"
+                android:orientation="vertical"></LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:text="Type:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spTYPEID"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="10dp"
+                        android:text="PasX:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spPASXID"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="10dp"
+                        android:text="Polarité:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spPOLARITE"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:text="Taille:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spTAILLEID"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="10dp"
+                        android:text="PasY:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spPASYID"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:text="Emballage:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spEmb"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+                    <TextView
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="10dp"
+                        android:text="Rayonnage:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <Spinner
+                        android:id="@+id/spRay"
+                        android:layout_width="200dp"
+                        android:layout_height="wrap_content"
+                        android:spinnerMode="dialog" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:orientation="horizontal">
+
+
+                    <TextView
+                        android:layout_width="170dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="10dp"
+                        android:text="N° Emballage:"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+                    <EditText
+                        android:id="@+id/etNoEmb"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:ems="10"
+                        android:enabled="false"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="22dp" />
+
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/dismiss"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:text="Annuler" />
+
+
+                <Button
+                    android:id="@+id/btcrt"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:text="Créer" />
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
